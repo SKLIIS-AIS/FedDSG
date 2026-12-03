@@ -1,3 +1,5 @@
+This paper has been accepted for publication in *Cybersecurity*.
+
 # FedDSG: Semantic Bias Filter (SBF) and Geometric Direction Constraint (GDC) for Federated Backdoor Defense
 **Official Implementation**
 
