@@ -1,0 +1,15 @@
+torch>=2.0
+torchvision>=0.15
+torchaudio>=2.0
+
+numpy>=1.20
+scipy>=1.7
+scikit-learn>=1.0
+
+matplotlib>=3.0
+tqdm>=4.60
+
+hdbscan>=0.8
+pyod>=1.0
+
+tensorboard>=2.0
