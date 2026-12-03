@@ -1,4 +1,4 @@
-This paper has been accepted for publication in *Cybersecurity*， and the original author's project link is https://github.com/shenmiren197/FedDSG
+This paper has been accepted for publication in *Cybersecurity*, and the original author's project link is https://github.com/shenmiren197/FedDSG
 
 
 # FedDSG: Semantic Bias Filter (SBF) and Geometric Direction Constraint (GDC) for Federated Backdoor Defense
